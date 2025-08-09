@@ -1,0 +1,22 @@
+[user]
+    name = Liam Walsh
+    email = 278427680+liamwalsh-dev@users.noreply.github.com
+[init]
+    defaultBranch = main
+[pull]
+    rebase = false
+[core]
+    editor = vim
+    autocrlf = input
+[color]
+    ui = auto
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    lg = log --oneline --graph --decorate -20
+    unstage = reset HEAD --
+    last = log -1 HEAD
+[push]
+    default = current
