@@ -10,7 +10,7 @@ autoload -U colors && colors
 autoload -Uz compinit && compinit
 
 export EDITOR=vim
-export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"
 
 parse_git_branch() {
     git branch 2>/dev/null | sed -n 's/^\* \(.*\)/ (\1)/p'
@@ -31,5 +31,6 @@ alias gp='git pull'
 alias xb='xcodebuild -quiet'
 alias swt='swift test'
 alias swr='swift run'
+alias derived='rm -rf ~/Library/Developer/Xcode/DerivedData/*'
 
 [ -f ~/.zshrc.local ] && source ~/.zshrc.local
