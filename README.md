@@ -12,10 +12,14 @@ install.sh symlinks things into `$HOME` and backs up anything it would clobber t
 
 ## what's here
 
-- `zshrc` — prompt, aliases, swift/xcode shortcuts
+- `zshrc` — prompt, aliases, swift/xcode shortcuts, brew on path
 - `vimrc` — minimal, used mostly for commit messages
 - `tmux.conf` — prefix C-a, vi keys
 - `gitconfig` — user + a few aliases
 - `install.sh` — symlink everything
 
-mac only. tested on sequoia.
+## machine-local stuff
+
+put anything you don't want in the repo into `~/.zshrc.local` — it's sourced at the end.
+
+mac only. tested on sequoia (apple silicon).
